@@ -1,0 +1,53 @@
+# The layered vacancy and the convertible position in the Brazilian federal civil service
+
+Code, aggregated outputs and file provenance supporting the manuscript of the same title, submitted to *Human Resource Management Journal*. The repository is shared through an anonymized link during blinded peer review; authorship is withheld.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `code/01_read_ods.mjs` | Reads the monthly OpenDocument files of the dataset "Cargos Vagos e Vacâncias" and writes the detailed organization by position sheet of each month as JSON Lines in `data/panel/`, with a schema record per file (name, SHA-256, sheets, header, record count). |
+| `code/01b_read_xlsx.mjs` | Same reading for the two months published as Excel workbooks (June and December 2024). |
+| `code/02_monthly_series.mjs` | Monthly aggregate series of approved, allocated, filled and vacant positions and of the two layers, with the checks of the accounting identity and of the hierarchy reported in Section 3.3. Writes `outputs/serie_mensal.csv`. |
+| `code/03_decompose_change.mjs` | Decomposes the change between two months by organization, career plan and position code (Sections 4.3 and 4.5). |
+| `code/04_career_plans.mjs` | Analyses by career plan and by positions flagged as in extinction (Section 4.4). Writes `outputs/camadas_por_plano_202108_202611.csv`. |
+| `code/05_plan_series.mjs` | Monthly series of the layers for selected career plans (Table 3). |
+| `code/06_figure1.mjs` | Draws Figure 1 from `outputs/serie_mensal.csv`. |
+| `code/07_manuscript_numbers.mjs` | Prints, from `outputs/serie_mensal.csv` alone, the series-level figures of Sections 4.1 and 4.2 and the rows of Table 2. |
+| `outputs/` | The monthly series, the layers by career plan at both ends of the period, and Figure 1 (SVG and PNG). |
+| `provenance/source_files.csv` | One line per monthly file: reference month, file name, URL, repository timestamp and listed size as shown on 13 December 2026, SHA-256 of the file used, detailed sheet and number of records. |
+| `provenance/schema_by_file.json` | The schema record written by scripts 01 and 01b for each file. |
+| `CHECKSUMS.sha256` | SHA-256 of every file in this repository. |
+
+## Data source
+
+"Cargos Vagos e Vacâncias", monthly files from August 2021 to November 2026 (64 files, 833,741 organization by position by month records), published by the federal personnel secretariat in the national open data repository: https://repositorio.dados.gov.br/segrt/cargos%20vagos%20e%20vacancia/. The one-page data dictionary is at the root of that folder (`Dicionario_CargosVagosVacancias.pdf`, SHA-256 `b32d019a66c98a7b59460022cc7279dc00c18e9a7f651e56f75b7ce6d54b5327` as downloaded on 13 December 2026). The source files are public and are not redistributed here. All 64 files were downloaded again on 13 December 2026 and every SHA-256 matched the one in `provenance/source_files.csv`.
+
+Column names used in the code: APROVADA (approved), DISTRIBUIDA (allocated), OCUPADA (filled), VAGA (official vacancy, equal to APROVADA − OCUPADA). In the outputs, APROV_NAO_DISTR is approved but not allocated (APROVADA − DISTRIBUIDA) and DISTR_NAO_OCUP is allocated but unfilled (DISTRIBUIDA − OCUPADA).
+
+## Reproducing the results
+
+The scripts need only Node.js (version 18 or later; tested with 22) and no packages. Scripts 01 and 01b call `tar` to extract the XML parts of each file (the system `tar.exe` on Windows, `bsdtar` elsewhere). Run everything from the repository root.
+
+```
+node code/01_read_ods.mjs data/panel <the 62 .ods files>
+node code/01b_read_xlsx.mjs data/panel_xlsx CargosVagosVacancias_202406.xlsx CargosVagosVacancias_202412.xlsx
+node code/02_monthly_series.mjs
+node code/04_career_plans.mjs 202108 202611
+node code/06_figure1.mjs outputs/figure1.svg
+node code/07_manuscript_numbers.mjs
+node code/03_decompose_change.mjs 202503 202504 APROVADA 15
+node code/05_plan_series.mjs "TRIBUTARIA E ADUANEIRA" --saltos
+```
+
+After script 01b, copy its two `.jsonl` files to `data/panel/` and append its two schema records to `data/panel/_esquema.json`. Script 07 needs only the files already in `outputs/`.
+
+Notes.
+
+- Code comments in the headers are in English; variable names and printed messages are in Portuguese.
+- Position codes are published as numbers in 63 files and as six-digit text in November 2026; the scripts compare them as numbers. In November 2026 an encoding error replaced one character in two career plan labels; script 04 harmonizes it before comparing plans.
+- Run on the same files, scripts 02, 04 and 06 reproduce byte for byte the files in `outputs/`.
+
+## License
+
+Code (`code/`): MIT License. Outputs, provenance records and documentation: CC BY 4.0. See `LICENSE.md`. The source dataset remains subject to the terms of use of the Brazilian open data portal.

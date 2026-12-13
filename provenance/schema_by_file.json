@@ -1,0 +1,2626 @@
+[
+ {
+  "competencia": "202108",
+  "arquivo": "CargosVagosVacancias_202108.ods",
+  "sha256": "403b7c0a1ed471289d9a88d18abb632585b659bca0da9ff0ea93361f9bed5f22",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgão_e_Cargo",
+    "linhas": 13115,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgão_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13115
+ },
+ {
+  "competencia": "202109",
+  "arquivo": "CargosVagosVacancias_202109.ods",
+  "sha256": "f19d680c1a1782af6422ea142e76624a2e501f15bd3a1cfee7b12f541525a2c0",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgão_e_Cargo",
+    "linhas": 13140,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgão_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13140
+ },
+ {
+  "competencia": "202110",
+  "arquivo": "CargosVagosVacancias_202110.ods",
+  "sha256": "aad122c6d1cd91e18b02654eff47bd5c589682daec6e6421dbb0e1951f7341de",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgão_e_Cargo",
+    "linhas": 13149,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgão_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13149
+ },
+ {
+  "competencia": "202111",
+  "arquivo": "CargosVagosVacancias_202111.ods",
+  "sha256": "3fde40705ffc0ededd504839e71424a67b091793f630d817766723accd0897e4",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13143,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13143
+ },
+ {
+  "competencia": "202112",
+  "arquivo": "CargosVagosVacancias_202112.ods",
+  "sha256": "e6e7aef97c7dcf685f9a6b8c4a24545b44e126414b77cb3ad2950c26ed9e2f6f",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13142,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13142
+ },
+ {
+  "competencia": "202201",
+  "arquivo": "CargosVagosVacancias_202201.ods",
+  "sha256": "3ca6b78880f1c1cf0821d97ee6b26719e0d62d8d3a6e3abed56d041011da9642",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13127,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13127
+ },
+ {
+  "competencia": "202202",
+  "arquivo": "CargosVagosVacancias_202202.ods",
+  "sha256": "5e91c84a10973f8ffa3cccfd7343d90e6d6b8b736f9e84d778a78abfe1a89d66",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13124,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13124
+ },
+ {
+  "competencia": "202203",
+  "arquivo": "CargosVagosVacancias_202203.ods",
+  "sha256": "787627410a3c32a47a88cb9895db967f0c74d94d68b86fcd9662050388f2354e",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13116,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13116
+ },
+ {
+  "competencia": "202204",
+  "arquivo": "CargosVagosVacancias_202204.ods",
+  "sha256": "2d66040147597c6f9cb41ea2ee28f4a0bc1955f33867a9d3eb3992accdb878aa",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13109,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13109
+ },
+ {
+  "competencia": "202205",
+  "arquivo": "CargosVagosVacancias_202205.ods",
+  "sha256": "dcb52e15b83e1b3b6816f2babb5f6239f6ae7a262287d103c4e9d3eb25ca016d",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13098,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13098
+ },
+ {
+  "competencia": "202206",
+  "arquivo": "CargosVagosVacancias_202206.ods",
+  "sha256": "272efa692a12d063e60a0f160a7a65b81245343cb350982208c6d7b3eff467ff",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 189,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13082,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13082
+ },
+ {
+  "competencia": "202207",
+  "arquivo": "CargosVagosVacancias_202207.ods",
+  "sha256": "251d7b6d469a04a35b90c3181e7298aa7968e2da281ce9bc082804e5661a1e71",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 190,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13098,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13098
+ },
+ {
+  "competencia": "202208",
+  "arquivo": "CargosVagosVacancias_202208.ods",
+  "sha256": "0f9a72ecb2a60ba52732a4c1c67f935b8914c3a0de32619b867c986ccee07b34",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 190,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13085,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13085
+ },
+ {
+  "competencia": "202209",
+  "arquivo": "CargosVagosVacancias_202209.ods",
+  "sha256": "b6e26ade4154b3a4bc4273b67b53c937df92919ba3598fd5325cbc37e935dc6b",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 190,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13068,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13068
+ },
+ {
+  "competencia": "202210",
+  "arquivo": "CargosVagosVacancias_202210.ods",
+  "sha256": "c797738c10d788f94715e5ef43b0f062da07135ef8ceb13aa733f2c1f8d40f03",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 190,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13063,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13063
+ },
+ {
+  "competencia": "202211",
+  "arquivo": "CargosVagosVacancias_202211.ods",
+  "sha256": "143a1c6ae1e35de332318bccf90f902e9bad546d6d31baa42deaf69f4b2d7aa2",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 190,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13051,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13051
+ },
+ {
+  "competencia": "202212",
+  "arquivo": "CargosVagosVacancias_202212.ods",
+  "sha256": "d47a9613b0f675c52fa87ba494b9342acc3a92fee6f6f512b467b0d1d0ea2cbc",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 192,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13042,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13042
+ },
+ {
+  "competencia": "202301",
+  "arquivo": "CargosVagosVacancias_202301.ods",
+  "sha256": "7ed89ac1215cb3c9705a7fa111ca6d1afeb2869ec069768e0e8226f0de554643",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 192,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13035,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13035
+ },
+ {
+  "competencia": "202302",
+  "arquivo": "CargosVagosVacancias_202302.ods",
+  "sha256": "f6f4953f8695cf4db270abc707a9f94f31a027dd59d92339b086a80fb545fd1e",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 193,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13060,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13060
+ },
+ {
+  "competencia": "202303",
+  "arquivo": "CargosVagosVacancias_202303.ods",
+  "sha256": "8d45b473d6c44dbd527bdc25d1aa8df8ac017740aa8ca142fa0adc4b2f08a45b",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 193,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13031,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13031
+ },
+ {
+  "competencia": "202304",
+  "arquivo": "CargosVagosVacancias_202304.ods",
+  "sha256": "17fabc4677afda97ee8443654bfbbaa821e4e17aadaff9e53d79c6df69c27561",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 193,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13019,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13019
+ },
+ {
+  "competencia": "202305",
+  "arquivo": "CargosVagosVacancias_202305.ods",
+  "sha256": "24dd5e9375a5d9a0a9c2a462c4410ca4390ab24444b54702aee11efc9008e114",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 194,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13032,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13032
+ },
+ {
+  "competencia": "202306",
+  "arquivo": "CargosVagosVacancias_202306.ods",
+  "sha256": "155c745ecdfadfa2767656f1799405d6ffe2a2eec3ef085aac551373abc91056",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 196,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13040,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13040
+ },
+ {
+  "competencia": "202307",
+  "arquivo": "CargosVagosVacancias_202307.ods",
+  "sha256": "d2b33fe73e91ee74c0ba9835294b7197450ba9913db69faf706546179f5b629e",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 201,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13146,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13146
+ },
+ {
+  "competencia": "202308",
+  "arquivo": "CargosVagosVacancias_202308.ods",
+  "sha256": "1157a5c915e173613181f31a744560991a3221385f8761576e490919b1397d9a",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 203,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13220,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13220
+ },
+ {
+  "competencia": "202309",
+  "arquivo": "CargosVagosVacancias_202309.ods",
+  "sha256": "3f24e190269d425276a965c03598fafd9567b3b1ae0841daf5786cc7d5a00cfb",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 205,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13252,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13252
+ },
+ {
+  "competencia": "202310",
+  "arquivo": "CargosVagosVacancias_202310.ods",
+  "sha256": "7a1c1123f946e28d88dc5a0508d003036003b5310b2765414db1f4c69a765180",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 214,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13317,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13317
+ },
+ {
+  "competencia": "202311",
+  "arquivo": "CargosVagosVacancias_202311.ods",
+  "sha256": "a3c4ba9f24feb3e0c1590be6e3506c7090756acb1a3d7ddd473b19d122ae8c48",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 215,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13352,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13352
+ },
+ {
+  "competencia": "202312",
+  "arquivo": "CargosVagosVacancias_202312.ods",
+  "sha256": "9973dbffec4430c8c3e93a4497887e712185ad40746aa98a9b9e9705aa5505ca",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 214,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13340,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13340
+ },
+ {
+  "competencia": "202401",
+  "arquivo": "CargosVagosVacancias_202401.ods",
+  "sha256": "cbe96f1f7d73c983bdd830ab3189fba47e4ab8c539d3c720812347b2374d724d",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 215,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13347,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13347
+ },
+ {
+  "competencia": "202402",
+  "arquivo": "CargosVagosVacancias_202402.ods",
+  "sha256": "70356a916effc1939a27daf8547b0ecfa2e20bb2c0dcced24b7b221eeb4cbec9",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 214,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13304,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13304
+ },
+ {
+  "competencia": "202403",
+  "arquivo": "CargosVagosVacancias_202403.ods",
+  "sha256": "bb887bc6cc3c6bec2a642ab6722ee70ec78d5647dec78e81b75b1be220555b52",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 215,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13300,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13300
+ },
+ {
+  "competencia": "202404",
+  "arquivo": "CargosVagosVacancias_202404.ods",
+  "sha256": "2e9a610d2462bd24e0f510ae2e070e377fb976ea88dca588c690352dccdc68c2",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 215,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13280,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13280
+ },
+ {
+  "competencia": "202405",
+  "arquivo": "CargosVagosVacancias_202405.ods",
+  "sha256": "ff3b022889dc2468cb41bb5636ea4c6d88d71141fef63b6cab48fcf0d4818f83",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 213,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13223,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13223
+ },
+ {
+  "competencia": "202406",
+  "arquivo": "CargosVagosVacancias_202406.xlsx",
+  "sha256": "571bdf6c19e5905dc23d27ae66381247846e9c8bc2a65b282a7518881f67eae4",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13196,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13196
+ },
+ {
+  "competencia": "202407",
+  "arquivo": "CargosVagosVacancias_202407.ods",
+  "sha256": "bd0ec1af58ca8f20b5cf323b060e2b0d8e3fe87c77c4db9040a58eb39b46e32d",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13193,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13193
+ },
+ {
+  "competencia": "202408",
+  "arquivo": "CargosVagosVacancias_202408.ods",
+  "sha256": "0040e4efd04ccae19ae35496f665fa4b5a5f72168d21d7dea8eb7b878caac27e",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 209,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13189,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13189
+ },
+ {
+  "competencia": "202409",
+  "arquivo": "CargosVagosVacancias_202409.ods",
+  "sha256": "21d70746a8d2aab74f84460d12a0594563c43aeb146f57470a9a0a2a01e810dd",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13190,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13190
+ },
+ {
+  "competencia": "202410",
+  "arquivo": "CargosVagosVacancias_202410.ods",
+  "sha256": "abbe616dbd94a55ef3f15a3bc1f8495e2b8cc9e5175be0f154307f22e5b53fd5",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 209,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13170,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13170
+ },
+ {
+  "competencia": "202411",
+  "arquivo": "CargosVagosVacancias_202411.ods",
+  "sha256": "a13d290ed9a9bb39d17d51169dcd040331db818dd73ef7c0c619bbc3948ae5cf",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13066,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13066
+ },
+ {
+  "competencia": "202412",
+  "arquivo": "CargosVagosVacancias_202412.xlsx",
+  "sha256": "6b4a6b1dd1f14de12f8b9dfd8ccb88f75c09a45217c3cc9777492bfaf20a5103",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13069,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13069
+ },
+ {
+  "competencia": "202501",
+  "arquivo": "CargosVagosVacancias_202501.ods",
+  "sha256": "38214b0cecdaaeb0862d426018e971a20c3e772baa3f39371ccf99376ad9d616",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13039,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13039
+ },
+ {
+  "competencia": "202502",
+  "arquivo": "CargosVagosVacancias_202502.ods",
+  "sha256": "e0ae44ad1825fc644282096bbe56b883ae2ac762fa4083bc9d9e0db0e1116618",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13027,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13027
+ },
+ {
+  "competencia": "202503",
+  "arquivo": "CargosVagosVacancias_202503.ods",
+  "sha256": "e281f285b85dc78e084d422615661a55295821a8b22c69de06aff4756e7691c4",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13021,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13021
+ },
+ {
+  "competencia": "202504",
+  "arquivo": "CargosVagosVacancias_202504.ods",
+  "sha256": "b32f716beddefa6b28f98857cb5d6c168da40d558f380053f9e1be73c4dcc218",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 210,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13185,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13185
+ },
+ {
+  "competencia": "202505",
+  "arquivo": "CargosVagosVacancias_202505.ods",
+  "sha256": "72109907333f0035a44b225581a102686c969d7e73325ea9378a7d2f8d5e778b",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13180,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13180
+ },
+ {
+  "competencia": "202506",
+  "arquivo": "CargosVagosVacancias_202506.ods",
+  "sha256": "c8dc2d8375b17a3963f4937e3588572a5ed5da27cf816b8b39bc55e54dd93035",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 13062,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 13062
+ },
+ {
+  "competencia": "202507",
+  "arquivo": "CargosVagosVacancias_202507.ods",
+  "sha256": "8fb69fa75374fc0c25e8537c32f790f7ac24aafa4da1a1f1035aab65dc912d69",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12984,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12984
+ },
+ {
+  "competencia": "202508",
+  "arquivo": "cargosvagosvacancias_202508.ods",
+  "sha256": "ae2160baf26ca53743355bcf955a00b106800af243ad13d0be1024a4e99063d4",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12941,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12941
+ },
+ {
+  "competencia": "202509",
+  "arquivo": "cargosvagosvacancias_202509.ods",
+  "sha256": "87514503b072ee4ec494250f24313e593fe4176915ce259a7409ed97ad8347ab",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12923,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12923
+ },
+ {
+  "competencia": "202510",
+  "arquivo": "cargosvagosvacancias_202510.ods",
+  "sha256": "a228708ca3d45b2ae8245c4925d8dbca944d8ba1c9bc7e517aa0c857f7e7837d",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12916,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12916
+ },
+ {
+  "competencia": "202511",
+  "arquivo": "CargosVagosVacancias_202511.ods",
+  "sha256": "25b88fa0c19f645ee656d4a78702a527dd749ec042e49de30945a91f1f3351e2",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12909,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12909
+ },
+ {
+  "competencia": "202512",
+  "arquivo": "cargosvagosvacancias_202512.ods",
+  "sha256": "5b31bdf991aa730d67c9f5cbd12ea208bfa45bf862bfd2dd3906a0ea4cfd882a",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12869,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12869
+ },
+ {
+  "competencia": "202601",
+  "arquivo": "CargosVagosVacancias_202601.ods",
+  "sha256": "1013e58a40c5ac9e39cb749ad811900058e6ef7e0421f12ee6f15e2ffcf8248c",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12856,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12856
+ },
+ {
+  "competencia": "202602",
+  "arquivo": "CargosVagosVacancias_202602.ods",
+  "sha256": "768b4db2324215266c793749e4b138831fa0196d61dc34d828019950b3c3cd2b",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12856,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12856
+ },
+ {
+  "competencia": "202603",
+  "arquivo": "CargosVagosVacancias_202603.ods",
+  "sha256": "d5b444a57d0e47347f40b990c245d6e5a8d3d6710bb4df74008322112fc581e1",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12769,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12769
+ },
+ {
+  "competencia": "202604",
+  "arquivo": "CargosVagosVacancias_202604.ods",
+  "sha256": "9856df7d2c19e506887b113fb7989d0dbad7c968a48f33aa28f2b58cf5684990",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12738,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12738
+ },
+ {
+  "competencia": "202605",
+  "arquivo": "CargosVagosVacancias_202605.ods",
+  "sha256": "bd8df5eb4eb059c6f3b836d31a01455d3c1b703b13e38253b8ffea2dd4c6a145",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 211,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12539,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12539
+ },
+ {
+  "competencia": "202606",
+  "arquivo": "CargosVagosVacancias_202606.ods",
+  "sha256": "7742913d4a7a8de6f20c9f6898ff5b908acff4d4cab773ae8713507e4bb06abd",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12537,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12537
+ },
+ {
+  "competencia": "202607",
+  "arquivo": "CargosVagosVacancias_202607.ods",
+  "sha256": "ca4527d13ed18e262f623a080bdf3389ef13350ae3a3432b7ddaa0b2309fa446",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12513,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12513
+ },
+ {
+  "competencia": "202608",
+  "arquivo": "CargosVagosVacancias_202608.ods",
+  "sha256": "b7dccdbc6db7875ed65da5343f96dda8a1c1ecce55d16039c50ddf4179830222",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12477,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12477
+ },
+ {
+  "competencia": "202609",
+  "arquivo": "CargosVagosVacancias_202609.ods",
+  "sha256": "545aa858ae68dd60e5ef7463f548ce3ff3fb5cfdfa5d71978348f5436b1aae89",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12464,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12464
+ },
+ {
+  "competencia": "202610",
+  "arquivo": "CargosVagosVacancias_202610.ods",
+  "sha256": "085e631680b63e3ad55667f016950aad143b92d6e7cfa5c2fc7e1b0567f1b1c8",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgao_e_Cargo",
+    "linhas": 12456,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgao_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12456
+ },
+ {
+  "competencia": "202611",
+  "arquivo": "CargosVagosVacancias_202611.ods",
+  "sha256": "e092424cd7923f5ae1bc8448495f24b6d8a9570d4aae981aab1f32ba8a5b55d1",
+  "abas": [
+   {
+    "nome": "por_Órgão",
+    "linhas": 212,
+    "colunas": 8
+   },
+   {
+    "nome": "por_Órgão_e_Cargo",
+    "linhas": 12357,
+    "colunas": 20
+   }
+  ],
+  "aba_detalhada": "por_Órgão_e_Cargo",
+  "cabecalho": [
+   "ANO_MES",
+   "ORGAO",
+   "NOME_ORGAO",
+   "SIGLA_ORGAO",
+   "NIVEL",
+   "CARGO",
+   "PLANO_CARREIRA",
+   "NOME_CARGO",
+   "APROVADA",
+   "DISTRIBUIDA",
+   "OCUPADA",
+   "VAGA",
+   "VACANCIA_POR_EXONERACAO",
+   "VACANCIA_POR_DEMISSAO",
+   "VACANCIA_POR_PROMOCAO",
+   "VACANCIA_POR_READAPTACAO",
+   "VACANCIA_POR_APOSENTADORIA",
+   "VACANCIA_POR_POSSE_CARGO_INAC",
+   "VACANCIA_POR_FALECIMENTO",
+   "CARGO_EM_EXTINCAO"
+  ],
+  "registros": 12357
+ }
+]
