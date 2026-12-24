@@ -55,7 +55,7 @@ svg += `<line x1="${ml}" x2="${ml + pw}" y1="${mt + ph}" y2="${mt + ph}" stroke=
 
 // faixa2025: recodificação de abril e maio de 2025
 { const a = x(meses.indexOf('202504')) - pw / 126, b = x(meses.indexOf('202505')) + pw / 126;
-  svg += `<rect x="${a}" y="${mt}" width="${b - a}" height="${ph}" fill="#ececec"/><text x="${a - 12}" y="${mt + 26}" text-anchor="end" font-size="24" fill="#333" ${fonte}>Recoding, Apr and May 2025</text>`; }
+  svg += `<rect x="${a}" y="${mt}" width="${b - a}" height="${ph}" fill="#ececec"/><text x="${a - 12}" y="${mt + 26}" text-anchor="end" font-size="24" fill="#333" ${fonte}>Apparent recoding, Apr and May 2025</text>`; }
 
 // linhas, quebradas nos meses ausentes
 for (const s of series) {

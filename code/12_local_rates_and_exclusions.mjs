@@ -1,23 +1,37 @@
 // Occupancy by organization around the two ordinances that withdrew positions from universities (Section 4.3), and results without
 // the tax and customs career and without the two education positions created in 2025 and 2026 (Section 4.1). Usage: node code/12_local_rates_and_exclusions.mjs
-// Writes outputs/occupancy_by_institution.csv and outputs/sensitivity_exclusions.csv.
+// Writes outputs/occupancy_by_institution.csv, outputs/occupancy_rises_by_interval.csv and outputs/sensitivity_exclusions.csv.
 import fs from 'node:fs';
 const files = fs.readdirSync('data/panel').filter(f => /^\d{6}\.jsonl$/.test(f)).sort(), month = files.map(f => f.slice(0, 6));
 const raw = files.map(f => fs.readFileSync('data/panel/' + f, 'utf8').trim().split('\n').map(l => { const x = JSON.parse(l); return { o: +x.ORGAO, n: x.NOME_ORGAO, c: +x.CARGO, p: x.PLANO_CARREIRA || '', v: [+x.APROVADA || 0, +x.DISTRIBUIDA || 0, +x.OCUPADA || 0] }; }));
 // 1. technical and administrative career in education, by organization, ministry (15000) left out; an organization enters when it has allocated positions of the career in both months
 const career = /Cargos T.cnico-Administrativos em Educa/i, MINISTRY = 15000;
 const byOrg = m => { const M = new Map(); for (const x of raw[month.indexOf(m)]) { if (x.o === MINISTRY || !career.test(x.p)) continue; const z = M.get(x.o) || { n: x.n, v: [0, 0, 0] }; x.v.forEach((y, j) => z.v[j] += y); M.set(x.o, z); } return M; };
-const out = ['ordinance;organization;name;positions_listed;approved_before;allocated_before;filled_before;approved_after;allocated_after;filled_after;rate_change_points'];
-for (const [act, file, annex, a, b] of [['1084', 'ordinance_1084_annexes_I_IV.csv', /^(I|IV)$/, '202410', '202411'], ['782', 'ordinance_782_annexes_I_II.csv', /^I$/, '202511', '202512']]) {
-  const listed = new Map(); for (const l of fs.readFileSync('legal_lists/' + file, 'utf8').trim().split('\n').slice(1)) { const [x, o, , q] = l.split(';'); if (annex.test(x)) listed.set(+o, (listed.get(+o) || 0) + +q); }
-  const A = byOrg(a), B = byOrg(b);
-  for (const [name, test] of [['listed', o => listed.has(o)], ['not listed', o => !listed.has(o)]]) {
-    let n = 0, up = 0, without = 0; const d = [];
-    for (const [o, x] of A) { const y = B.get(o); if (!test(o) || !y || !x.v[1] || !y.v[1]) continue; const r = 100 * (y.v[2] / y.v[1] - x.v[2] / x.v[1]); n++; d.push(r); if (r > 0) { up++; if (y.v[2] <= x.v[2]) without++; } out.push([act, o, x.n, listed.get(o) || 0, ...x.v, ...y.v, r.toFixed(3)].join(';')); }
-    d.sort((x, y) => x - y); console.log(`ordinance ${act}, ${a} to ${b}, ${name}: organizations ${n}, rate rose ${up}, rose without more filled positions ${without}, median ${((d[(d.length - 1) >> 1] + d[d.length >> 1]) / 2).toFixed(2)} points`);
+// The group is defined by the list of outgoing positions, whether or not the organization also receives positions. The net balance of the act uses the codes of the
+// career (prefix 701). A "rise" below means a higher rate with no net increase in filled positions, which requires a fall in allocated positions.
+const median = a => { a = [...a].sort((x, y) => x - y); return a.length ? (a[(a.length - 1) >> 1] + a[a.length >> 1]) / 2 : NaN; };
+const read = (file, annexes, codes) => { const M = new Map(); for (const l of fs.readFileSync('legal_lists/' + file, 'utf8').trim().split('\n').slice(1)) { const [x, o, c, q] = l.split(';'); if (annexes.includes(x) && codes.test(c)) M.set(+o, (M.get(+o) || 0) + +q); } return M; };
+const add = (A, B) => { const M = new Map(A); for (const [o, q] of B) M.set(o, (M.get(o) || 0) + q); return M; };
+const F4 = 'ordinance_1084_annexes_I_IV.csv', F23 = 'ordinance_1084_annexes_II_III.csv', F7 = 'ordinance_782_annexes_I_II.csv';
+const acts = [['1084', '202410', '202411', c => read(F4, ['I', 'IV'], c), c => read(F23, ['II', 'III'], c)], ['782', '202511', '202512', c => read(F7, ['I'], c), c => read(F7, ['II'], c)]];
+const all = month.map(byOrg), step = (A, B, o) => { const x = A.get(o)?.v, y = B.get(o)?.v; if (!x || !y || !x[1] || !y[1]) return null; const d = 100 * (y[2] / y[1] - x[2] / x[1]); return { x, y, r: 100 * x[2] / x[1], d, up: d > 1e-9, rise: d > 1e-9 && y[2] <= x[2] }; };
+const out = ['ordinance;organization;name;group;positions_out;positions_in;career_out;career_in;status;approved_before;allocated_before;filled_before;approved_after;allocated_after;filled_after;rate_before;rate_change_points;rate_rose;rose_with_no_net_increase_in_filled'];
+const other = ['ordinance;interval_end;group;organizations_compared;rises_with_no_net_increase_in_filled'], groups = [];
+for (const [act, a, b, outgoing, incoming] of acts) {
+  const O = outgoing(/./), I = incoming(/./), o7 = outgoing(/^701/), i7 = incoming(/^701/), A = byOrg(a), B = byOrg(b), L = [], N = []; groups.push(O);
+  for (const o of new Set([...A.keys(), ...B.keys(), ...O.keys(), ...I.keys()])) {
+    const z = step(A, B, o), g = O.has(o) ? 'listed' : 'other', q = [O.get(o) || 0, I.get(o) || 0, o7.get(o) || 0, i7.get(o) || 0], v = m => m.get(o)?.v || ['', '', ''];
+    if (z) (O.has(o) ? L : N).push({ o, net: q[2] - q[3], inn: q[1], ...z });
+    out.push([act, o, (A.get(o) || B.get(o))?.n || '', g, ...q, z ? 'compared' : 'no allocated positions of the career in one of the months', ...v(A), ...v(B), z ? z.r.toFixed(3) : '', z ? z.d.toFixed(3) : '', z ? +z.up : '', z ? +z.rise : ''].join(';'));
   }
+  const p = (t, S) => console.log(`ordinance ${act}, ${t}: organizations ${S.length}, rate rose ${S.filter(x => x.up).length}, rose with no net increase in filled ${S.filter(x => x.rise).length}, median initial rate ${median(S.map(x => x.r)).toFixed(1)}, median change ${median(S.map(x => x.d)).toFixed(2)} points`);
+  p('listed', L); p('other', N); p('listed, net loss of career positions in the act', L.filter(x => x.net > 0)); p('listed, no net loss in the act', L.filter(x => x.net <= 0)); p('other, received positions', N.filter(x => x.inn)); 
+  for (const [lo, hi] of [[0, 95], [95, 97], [97, 101]]) for (const [t, S] of [['listed', L], ['other', N]]) p(`${t}, initial rate from ${lo} to below ${hi}`, S.filter(x => x.r >= lo && x.r < hi));
+  // the same organizations in the other intervals of the series
+  for (const [t, S] of [['listed', L], ['other', N]]) { let n = 0, w = 0; for (let k = 1; k < month.length; k++) { const Z = S.map(x => step(all[k - 1], all[k], x.o)).filter(Boolean), c = Z.filter(x => x.rise).length; other.push([act, month[k], t, Z.length, c].join(';')); if (month[k] !== '202411' && month[k] !== '202512') { n += Z.length; w += c; } } console.log(`ordinance ${act}, ${t}, other 61 intervals: ${w} of ${n} (${(100 * w / n).toFixed(1)}%)`); }
 }
-fs.writeFileSync('outputs/occupancy_by_institution.csv', out.join('\n') + '\n');
+console.log('universities listed in both ordinances', [...groups[0].keys()].filter(o => groups[1].has(o)).length, 'distinct', new Set([...groups[0].keys(), ...groups[1].keys()]).size);
+fs.writeFileSync('outputs/occupancy_by_institution.csv', out.join('\n') + '\n'); fs.writeFileSync('outputs/occupancy_rises_by_interval.csv', other.join('\n') + '\n');
 // 2. exclusions, for the end points and the other windows
 const tax = x => /^Carreira Tribut.ria e Aduaneira/i.test(x.p), edu = x => x.c === 643001 || x.c === 644001;
 const avg = L => [0, 1, 2].map(j => L.reduce((s, x) => s + x[j], 0) / L.length);
