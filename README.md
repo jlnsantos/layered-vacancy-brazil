@@ -1,4 +1,4 @@
-# The layered vacancy and the convertible position in the Brazilian federal civil service
+# When vacancy counts conceal workforce change in Brazil's federal civil service
 
 Code, aggregated outputs and file provenance supporting the manuscript of the same title, submitted to *Human Resource Management Journal*. The repository is shared through an anonymized link during blinded peer review; authorship is withheld.
 
@@ -16,10 +16,12 @@ Code, aggregated outputs and file provenance supporting the manuscript of the sa
 | `code/07_manuscript_numbers.mjs` | Prints, from `outputs/serie_mensal.csv` alone, the series-level figures of Sections 4.1 and 4.2 and the rows of Table 2. |
 | `code/08_transfers.mjs` | Measures, for each interval, how much of the fall in allocated positions coincided with approved positions of the same code passing from one organization code to another (Section 4.2). Writes `outputs/transfers_between_organizations.csv`. |
 | `code/09_episodes.mjs` | Reproduces the rows of Table 3, the comparison between the legal lists and the record (Section 4.3) and the change in filled positions by codes designated for extinction (Section 4.4). |
-| `legal_lists/` | Quantities by organization and position code transcribed from Law 14,724 (Annex VII), Law 15,141 (Annex CCXXVII, Table I) and Ordinance 1,084 of the Ministry of Education (Annexes I and IV). |
+| `code/10_robustness.mjs` | Checks reported in Sections 4.1, 4.2 and 4.4 (other windows, thresholds, decomposition of the occupancy rate, transfers with entries taken from other months, extinction flag of the first month). Writes `outputs/transfers_by_code.csv`, with the quantities behind the match of each position code and interval, and `outputs/recoding_2025.csv`, with the codes affected by the recoding of 2025. |
+| `legal_lists/` | Quantities by organization and position code transcribed from Law 14,724 (Annex VII), Law 15,141 (Annex CCXXVII, Table I), Ordinance 1,084 (Annexes I and IV) and Ordinance 782 (Annexes I and II) of the Ministry of Education, and the position codes of Law 15,141, Annex CCXXVII, Table III. |
 | `outputs/` | The monthly series, the layers by career plan at both ends of the period, the transfers between organization codes by interval, and Figure 1 (SVG and PNG). |
 | `provenance/source_files.csv` | One line per monthly file: reference month, file name, URL, repository timestamp and listed size as shown on 13 December 2026, SHA-256 of the file used, detailed sheet and number of records. |
 | `provenance/schema_by_file.json` | The schema record written by scripts 01 and 01b for each file. |
+| `provenance/searches_and_requests.md` | Expressions and periods of the searches in the official gazette and the content of the two freedom-of-information replies, without identification of the applicant. |
 | `CHECKSUMS.sha256` | SHA-256 of every file in this repository. |
 
 ## Data source
@@ -35,23 +37,25 @@ The scripts need only Node.js (version 18 or later; tested with 22) and no packa
 ```
 node code/01_read_ods.mjs data/panel <the 62 .ods files>
 node code/01b_read_xlsx.mjs data/panel_xlsx CargosVagosVacancias_202406.xlsx CargosVagosVacancias_202412.xlsx
+# copy the two .jsonl files from data/panel_xlsx to data/panel and append their two schema records to data/panel/_esquema.json
 node code/02_monthly_series.mjs
 node code/04_career_plans.mjs 202108 202611
 node code/06_figure1.mjs outputs/figure1.svg
 node code/07_manuscript_numbers.mjs
 node code/08_transfers.mjs
 node code/09_episodes.mjs
+node code/10_robustness.mjs
 node code/03_decompose_change.mjs 202503 202504 APROVADA 15
 node code/05_plan_series.mjs "TRIBUTARIA E ADUANEIRA" --saltos
 ```
 
-After script 01b, copy its two `.jsonl` files to `data/panel/` and append its two schema records to `data/panel/_esquema.json`. Script 07 needs only the files already in `outputs/`.
+The two Excel months must be joined to the panel before script 02, as shown above. Script 07 needs only the files already in `outputs/`.
 
 Notes.
 
 - Code comments in the headers are in English; variable names and printed messages are in Portuguese.
 - Position codes are published as numbers in 63 files and as six-digit text in November 2026; the scripts compare them as numbers. In November 2026 an encoding error replaced one character in two career plan labels; script 04 harmonizes it before comparing plans.
-- Run on the same files, scripts 02, 04, 06 and 08 reproduce byte for byte the files in `outputs/`.
+- Run on the same files, scripts 02, 04, 06, 08 and 10 reproduce byte for byte the files in `outputs/`.
 
 ## License
 
