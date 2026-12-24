@@ -18,8 +18,9 @@ Code, aggregated outputs and file provenance supporting the manuscript of the sa
 | `code/09_episodes.mjs` | Reproduces the rows of Table 3, the comparison between the legal lists and the record (Section 4.3) and the change in filled positions by codes designated for extinction (Section 4.4). |
 | `code/10_robustness.mjs` | Checks reported in Sections 4.1, 4.2 and 4.4 (other windows, thresholds, decomposition of the occupancy rate, transfers with entries taken from other months, comparison of the extinction result by position code and by organization and position code). A shifted month enters only for the intervals that the series covers. Writes `outputs/transfers_by_code.csv`, with the quantities behind the match of each position code and interval, and `outputs/recoding_2025.csv`, with the codes affected by the recoding of 2025. |
 | `code/11_legal_list_residuals.mjs` | Compares the lists of the laws with the net falls in the record, item by item. |
+| `code/12_local_rates_and_exclusions.mjs` | Compares, organization by organization, the occupancy rate of the technical and administrative career in education before and after the two ordinances that withdrew positions from universities (Section 4.3), and repeats the results of Section 4.1 without the tax and customs career, without the two education positions created in 2025 and 2026, and without both. It also prints the share of the change in filled positions held by the eight intervals of Table 2 and the one record that breaks the hierarchy of the counts. Writes `outputs/occupancy_by_institution.csv` and `outputs/sensitivity_exclusions.csv`, with the counts behind each rate. |
 | `legal_lists/` | Quantities by organization and position code transcribed from Law 14,724 (Annex VII), Law 15,141 (Annex CCXXVII, Table I, and Annex CCCX), Ordinance 1,084 (Annexes I and IV) and Ordinance 782 (Annexes I and II) of the Ministry of Education, and the position codes of Law 15,141, Annex CCXXVII, Table III. |
-| `outputs/` | The monthly series, the layers by career plan at both ends of the period, the transfers between organization codes by interval, and Figure 1 (SVG and PNG). |
+| `outputs/` | The monthly series, the layers by career plan at both ends of the period, the transfers between organization codes by interval, the occupancy by institution around the two ordinances, the results with exclusions, and Figure 1 (SVG and PNG). |
 | `provenance/source_files.csv` | One line per monthly file: reference month, file name, URL, repository timestamp and listed size as shown on 13 December 2026, SHA-256 of the file used, detailed sheet and number of records. |
 | `provenance/schema_by_file.json` | The schema record written by scripts 01 and 01b for each file. |
 | `provenance/reconciliation.md` | Differences between the legal lists and the record, and what each quantity measures. |
@@ -48,6 +49,7 @@ node code/08_transfers.mjs
 node code/09_episodes.mjs
 node code/10_robustness.mjs
 node code/11_legal_list_residuals.mjs
+node code/12_local_rates_and_exclusions.mjs
 node code/03_decompose_change.mjs 202503 202504 APROVADA 15
 node code/05_plan_series.mjs "TRIBUTARIA E ADUANEIRA" --saltos
 ```
@@ -58,7 +60,7 @@ Notes.
 
 - Code comments in the headers are in English; variable names and printed messages are in Portuguese.
 - Position codes are published as numbers in 63 files and as six-digit text in November 2026; the scripts compare them as numbers. In November 2026 an encoding error replaced one character in two career plan labels; script 04 harmonizes it before comparing plans.
-- Run on the same files, scripts 02, 04, 06, 08 and 10 reproduce byte for byte the files in `outputs/`.
+- Run on the same files, scripts 02, 04, 06, 08, 10 and 12 reproduce byte for byte the files in `outputs/`.
 
 ## License
 

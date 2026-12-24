@@ -18,3 +18,15 @@ Differences between the quantities in the laws and the net changes in approved p
 ## Career plan of the intelligence agency
 
 The data dictionary says that the intelligence careers of the agency are excluded. The files list five career plan labels whose name ends in ABIN or contains it: the four careers (Oficial de Inteligência, Agente de Inteligência, Oficial Técnico de Inteligência, Agente Técnico de Inteligência) and the general label of the plan. The results without the plan leave out the five labels, not every position of the agency.
+
+## Matching rules and denominators
+
+- An episode was included for its size (an interval with a change of 3,000 or more allocated positions) or because a statute or ordinance publishes a list of positions that can be set against the record.
+- Lists were matched to the record by organization code and position code, between the last file before the change and the first file after it. A listed combination that is absent from a file counts as zero in that month.
+- A position code that exists in only one of two compared files counts as zero in the other.
+- The transfers of Section 4.2 are a ceiling. The 64.9% has as denominator the 61,095 positions lost by the position codes with a net fall, summed over eight intervals. Entries taken from one, two, three or six months earlier, or one month later, use the same eight intervals and denominator. Entries taken from two, three or six months later use seven intervals and 55,301, because the series ends in November 2026.
+- One record breaks the order filled, allocated, approved. It is position code 707001 in organization 26407 in April 2025, with 797 approved, 798 allocated and 786 filled positions. It was kept as published.
+
+## Occupancy by institution
+
+The universities listed are those in Annexes I and IV of Ordinance 1,084 (65) and in Annex I of Ordinance 782 (60). The other organizations are all those with allocated positions of the technical and administrative career in both months, without the Ministry of Education. Most of them are federal institutes. The comparison is descriptive, covers one month around each ordinance and does not identify admissions.
