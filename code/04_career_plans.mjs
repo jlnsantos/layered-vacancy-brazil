@@ -1,6 +1,7 @@
-// Analyses by career plan and by positions flagged as in extinction (Section 4.4): coverage of plans,
+// Analyses by career plan and by positions flagged as in extinction: coverage of plans,
 // filled positions in extinction at both ends, gross loss position by position within each plan, and layers
 // by plan at both ends. Writes outputs/camadas_por_plano_<start>_<end>.csv.
+// Losses are counted by organization and position, so a change of organization code counts as a loss. Section 4.4 uses 09_episodes.mjs.
 // Usage: node code/04_career_plans.mjs 202108 202611
 import fs from 'node:fs';
 const [INI, FIM] = process.argv.slice(2);

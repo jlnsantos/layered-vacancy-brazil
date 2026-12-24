@@ -10,11 +10,14 @@ Code, aggregated outputs and file provenance supporting the manuscript of the sa
 | `code/01b_read_xlsx.mjs` | Same reading for the two months published as Excel workbooks (June and December 2024). |
 | `code/02_monthly_series.mjs` | Monthly aggregate series of approved, allocated, filled and vacant positions and of the two layers, with the checks of the accounting identity and of the hierarchy reported in Section 3.3. Writes `outputs/serie_mensal.csv`. |
 | `code/03_decompose_change.mjs` | Decomposes the change between two months by organization, career plan and position code (Sections 4.3 and 4.5). |
-| `code/04_career_plans.mjs` | Analyses by career plan and by positions flagged as in extinction (Section 4.4). Writes `outputs/camadas_por_plano_202108_202611.csv`. |
+| `code/04_career_plans.mjs` | Layers by career plan at both ends of the period. It also prints losses by organization and position, which are not reported in the manuscript because a change of organization code counts as a loss. Writes `outputs/camadas_por_plano_202108_202611.csv`. |
 | `code/05_plan_series.mjs` | Monthly series of the layers for selected career plans (Table 3). |
 | `code/06_figure1.mjs` | Draws Figure 1 from `outputs/serie_mensal.csv`. |
 | `code/07_manuscript_numbers.mjs` | Prints, from `outputs/serie_mensal.csv` alone, the series-level figures of Sections 4.1 and 4.2 and the rows of Table 2. |
-| `outputs/` | The monthly series, the layers by career plan at both ends of the period, and Figure 1 (SVG and PNG). |
+| `code/08_transfers.mjs` | Measures, for each interval, how much of the fall in allocated positions coincided with approved positions of the same code passing from one organization code to another (Section 4.2). Writes `outputs/transfers_between_organizations.csv`. |
+| `code/09_episodes.mjs` | Reproduces the rows of Table 3, the comparison between the legal lists and the record (Section 4.3) and the change in filled positions by codes designated for extinction (Section 4.4). |
+| `legal_lists/` | Quantities by organization and position code transcribed from Law 14,724 (Annex VII), Law 15,141 (Annex CCXXVII, Table I) and Ordinance 1,084 of the Ministry of Education (Annexes I and IV). |
+| `outputs/` | The monthly series, the layers by career plan at both ends of the period, the transfers between organization codes by interval, and Figure 1 (SVG and PNG). |
 | `provenance/source_files.csv` | One line per monthly file: reference month, file name, URL, repository timestamp and listed size as shown on 13 December 2026, SHA-256 of the file used, detailed sheet and number of records. |
 | `provenance/schema_by_file.json` | The schema record written by scripts 01 and 01b for each file. |
 | `CHECKSUMS.sha256` | SHA-256 of every file in this repository. |
@@ -36,6 +39,8 @@ node code/02_monthly_series.mjs
 node code/04_career_plans.mjs 202108 202611
 node code/06_figure1.mjs outputs/figure1.svg
 node code/07_manuscript_numbers.mjs
+node code/08_transfers.mjs
+node code/09_episodes.mjs
 node code/03_decompose_change.mjs 202503 202504 APROVADA 15
 node code/05_plan_series.mjs "TRIBUTARIA E ADUANEIRA" --saltos
 ```
@@ -46,7 +51,7 @@ Notes.
 
 - Code comments in the headers are in English; variable names and printed messages are in Portuguese.
 - Position codes are published as numbers in 63 files and as six-digit text in November 2026; the scripts compare them as numbers. In November 2026 an encoding error replaced one character in two career plan labels; script 04 harmonizes it before comparing plans.
-- Run on the same files, scripts 02, 04 and 06 reproduce byte for byte the files in `outputs/`.
+- Run on the same files, scripts 02, 04, 06 and 08 reproduce byte for byte the files in `outputs/`.
 
 ## License
 
